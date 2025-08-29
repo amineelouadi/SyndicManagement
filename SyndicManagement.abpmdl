@@ -1,0 +1,80 @@
+{
+  "template": "app",
+  "imports": {
+    "Volo.Abp.LeptonXLiteTheme": {
+      "version": "4.1.0",
+      "isInstalled": true
+    },
+    "Volo.Abp.Account": {
+      "version": "9.1.0",
+      "isInstalled": true
+    },
+    "Volo.Abp.OpenIddict": {
+      "version": "9.1.0",
+      "isInstalled": true
+    },
+    "Volo.Abp.Identity": {
+      "version": "9.1.0",
+      "isInstalled": true
+    },
+    "Volo.Abp.TenantManagement": {
+      "version": "9.1.0",
+      "isInstalled": true
+    },
+    "Volo.Abp.SettingManagement": {
+      "version": "9.1.0",
+      "isInstalled": true
+    },
+    "Volo.Abp.PermissionManagement": {
+      "version": "9.1.0",
+      "isInstalled": true
+    },
+    "Volo.Abp.FeatureManagement": {
+      "version": "9.1.0",
+      "isInstalled": true
+    }
+  },
+  "folders": {
+    "items": {
+      "src": {}
+    }
+  },
+  "packages": {
+    "SyndicManagement.Application": {
+      "path": "src/SyndicManagement.Application/SyndicManagement.Application.abppkg",
+      "folder": "src"
+    },
+    "SyndicManagement.Domain.Shared": {
+      "path": "src/SyndicManagement.Domain.Shared/SyndicManagement.Domain.Shared.abppkg",
+      "folder": "src"
+    },
+    "SyndicManagement.Application.Contracts": {
+      "path": "src/SyndicManagement.Application.Contracts/SyndicManagement.Application.Contracts.abppkg",
+      "folder": "src"
+    },
+    "SyndicManagement.HttpApi": {
+      "path": "src/SyndicManagement.HttpApi/SyndicManagement.HttpApi.abppkg",
+      "folder": "src"
+    },
+    "SyndicManagement.HttpApi.Client": {
+      "path": "src/SyndicManagement.HttpApi.Client/SyndicManagement.HttpApi.Client.abppkg",
+      "folder": "src"
+    },
+    "SyndicManagement.EntityFrameworkCore": {
+      "path": "src/SyndicManagement.EntityFrameworkCore/SyndicManagement.EntityFrameworkCore.abppkg",
+      "folder": "src"
+    },
+    "SyndicManagement.DbMigrator": {
+      "path": "src/SyndicManagement.DbMigrator/SyndicManagement.DbMigrator.abppkg",
+      "folder": "src"
+    },
+    "SyndicManagement.HttpApi.Host": {
+      "path": "src/SyndicManagement.HttpApi.Host/SyndicManagement.HttpApi.Host.abppkg",
+      "folder": "src"
+    },
+    "SyndicManagement.Domain": {
+      "path": "src/SyndicManagement.Domain/SyndicManagement.Domain.abppkg",
+      "folder": "src"
+    }
+  }
+}
